@@ -18,10 +18,13 @@
 <p>The data is used only to upload, schedule, update and delete videos on the user's own YouTube channel, and to show the status of those uploads inside the app. The app does not use data for advertising, profiling or analytics.</p>
 
 <h2>Storage and security</h2>
-<p>All data is stored only on the user's own computer. The schedule is stored in a local file. OAuth tokens and API credentials are stored encrypted using the operating system's built-in encryption (Windows DPAPI). The app has no server, and no data is sent to the developer or to any party other than Google/YouTube.</p>
+<p>All data is stored only on the user's own computer. The schedule is stored in a local file. OAuth tokens and API credentials are stored encrypted using the operating system's built-in encryption (Windows DPAPI). The app has no server, and no data is sent to the developer. Data is sent only to Google/YouTube, and to Anthropic if the user turns on the optional Claude integration described below.</p>
 
 <h2>Sharing</h2>
-<p>The app does not sell, share or disclose any user data to third parties. Data is sent only to YouTube in order to perform the actions the user requests.</p>
+<p>The app does not sell any user data and does not share it for advertising or any other purpose. Data is sent to YouTube in order to perform the actions the user requests. The only other party that can receive data is Anthropic, and only when the user turns on the optional Claude integration.</p>
+
+<h2>Optional Claude integration</h2>
+<p>The app includes an optional integration with the Claude desktop app by Anthropic. It is off by default and is only active after the user connects it in the app. When it is on, the user can ask Claude to list, plan, edit or delete posts. To do this, Claude can read and change the local schedule: post titles, descriptions, tags, publish times, upload status, the name of the connected channel and links to the uploaded videos. This information, and what the user asks, is processed by Anthropic under the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>. Claude never receives the OAuth tokens and does not call the YouTube API itself; all YouTube actions are still carried out by the app. The user can turn the integration off at any time on the Claude page of the app ("Ontkoppelen", which means Disconnect).</p>
 
 <h2>Cookies</h2>
 <p>The app does not use cookies or similar tracking technologies.</p>
