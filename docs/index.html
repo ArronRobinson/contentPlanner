@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Content Planner</title><link rel="stylesheet" href="style.css"></head><body>
+<h1>Content Planner</h1>
+<p>Content Planner is a personal desktop application for Windows, built and used by Arron Robinson to schedule videos for his own YouTube channel.</p>
+<h2>What it does</h2>
+<ul>
+<li>Lets the channel owner pick a video file on his own computer, enter a title, description and tags, and choose a publish date and time.</li>
+<li>Uploads the video to the owner's own YouTube channel through the YouTube Data API (<code>videos.insert</code>) as a private video with a scheduled publish time (<code>status.publishAt</code>), so YouTube publishes it automatically.</li>
+<li>Lets the owner change the title, description, tags or publish time of a scheduled upload (<code>videos.update</code>), set a custom thumbnail (<code>thumbnails.set</code>), or delete an upload (<code>videos.delete</code>).</li>
+<li>Reads the authenticated channel's name and thumbnail (<code>channels.list</code>, <code>mine=true</code>) to show which channel is connected.</li>
+</ul>
+<h2>Who can use it</h2>
+<p>The app is not offered to the public. It runs locally on the owner's computer and only accesses the YouTube channel that the owner himself authorizes with Google OAuth. There is no server, no user accounts and no data sharing.</p>
+<h2>Links</h2>
+<ul><li><a href="privacy.html">Privacy Policy</a></li><li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></li></ul>
+<footer>Contact: arron.robinson1234@gmail.com</footer>
+</body></html>
