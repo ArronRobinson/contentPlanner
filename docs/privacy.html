@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy Policy – Content Planner</title><link rel="stylesheet" href="style.css"></head><body>
 <h1>Privacy Policy – Content Planner</h1>
-<p><em>Last updated: 8 December 2026</em></p>
+<p><em>Last updated: 9 December 2026</em></p>
 <p>Content Planner ("the app") is a personal desktop application that runs locally on the computer of its owner and only user, Arron Robinson. This policy explains how the app handles data, including data obtained through YouTube API Services.</p>
 
 <h2>YouTube API Services</h2>
@@ -18,13 +18,17 @@
 <p>The data is used only to upload, schedule, update and delete videos on the user's own YouTube channel, and to show the status of those uploads inside the app. The app does not use data for advertising, profiling or analytics.</p>
 
 <h2>Storage and security</h2>
-<p>All data is stored only on the user's own computer. The schedule is stored in a local file. OAuth tokens and API credentials are stored encrypted using the operating system's built-in encryption (Windows DPAPI). The app has no server, and no data is sent to the developer. Data is sent only to Google/YouTube, and to Anthropic if the user turns on the optional Claude integration described below.</p>
+<p>All data is stored only on the user's own computer. The schedule is stored in a local file. OAuth tokens and API credentials are stored encrypted using the operating system's built-in encryption (Windows DPAPI). The app has no server, and no data is sent to the developer. Data is sent only to the services the user chooses to use: Google/YouTube; Meta (Instagram) and Cloudflare when the user publishes to Instagram; and Anthropic if the user turns on the optional Claude integration. These are described below.</p>
 
 <h2>Sharing</h2>
-<p>The app does not sell any user data and does not share it for advertising or any other purpose. Data is sent to YouTube in order to perform the actions the user requests. The only other party that can receive data is Anthropic, and only when the user turns on the optional Claude integration.</p>
+<p>The app does not sell any user data and does not share it for advertising or any other purpose. Data is sent to YouTube in order to perform the actions the user requests. Other parties receive data only for features the user turns on: Meta and Cloudflare for publishing to Instagram, and Anthropic for the optional Claude integration. Data obtained through YouTube API Services (such as channel information and YouTube video IDs) is never sent to Meta or Cloudflare.</p>
 
 <h2>Optional Claude integration</h2>
 <p>The app includes an optional integration with the Claude desktop app by Anthropic. It is off by default and is only active after the user connects it in the app. When it is on, the user can ask Claude to list, plan, edit or delete posts. To do this, Claude can read and change the local schedule: post titles, descriptions, tags, publish times, upload status, the name of the connected channel and links to the uploaded videos. This information, and what the user asks, is processed by Anthropic under the <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>. Claude never receives the OAuth tokens and does not call the YouTube API itself; all YouTube actions are still carried out by the app. The user can turn the integration off at any time on the Claude page of the app ("Ontkoppelen", which means Disconnect).</p>
+
+<h2>Optional Instagram publishing</h2>
+<p>The app can also publish Reels to the user's own Instagram professional account through Meta's Instagram API. This is only active after the user connects an Instagram account in the app. For this, the app stores the Instagram account ID, name and profile picture, and an access token for the connected Facebook Page (encrypted on the user's computer). When a Reel is published, the video file, caption and hashtags are sent to Meta, under the <a href="https://www.facebook.com/privacy/policy/">Meta Privacy Policy</a>.</p>
+<p>Instagram only accepts videos from a public web address. While a Reel is being published, the app therefore makes that one video file available for a few minutes through a temporary Cloudflare link with a random address (a Cloudflare "quick tunnel", using Cloudflare's cloudflared program). Only that file can be reached through the link, and the link is closed as soon as publishing has finished or failed. The file passes through Cloudflare's network under the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>. The user can disconnect Instagram in the app at any time, and can remove the app's access in Facebook's settings under Business integrations.</p>
 
 <h2>Cookies</h2>
 <p>The app does not use cookies or similar tracking technologies.</p>
